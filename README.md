@@ -1,9 +1,9 @@
 <div align="center">
 	<img width="200" height="200" src="https://airenamify.com/images/icon.png" alt="Awesome">
 	<br>
-  <h1>
+  <h2>
     <a href="https://airenamify.com" rel="dofollow">AiRenamify - Smartly Rename Your Files with AI</a>
-  </h1>
+  </h2>
 </div>
 
 
